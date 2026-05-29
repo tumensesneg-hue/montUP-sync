@@ -1,0 +1,6 @@
+{
+  "name": "Document Tracking Super App",
+  "description": "Multi-role administrative workflow dashboard, digital signature pads, handover timelines, and custom Google Apps Script hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
